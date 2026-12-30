@@ -4,8 +4,9 @@
 
 ### 🐬&nbsp;About me
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;💼 Current Frontend Robotics Engineer at [Intrinsic](https://www.intrinsic.ai), an AI robotics group @ Google \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;💼 Former Software Engineer at TARTLE, contributing to production web applications used by a global user base \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🚀 Frontend-focused engineer using React and TypeScript, with some experience in full-stack development \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🚀 Frontend-leaning software engineer with TypeScript and React + Angular, with some experience in Python and Ruby on Rails \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;☁️ Actively learning AWS Cloud and working toward the AWS DVA and SAA certifications \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🎓 UC Santa Cruz graduate with Bachelors in Computer Science and Cognitive Science
 
@@ -43,7 +44,7 @@
 
 ### 🎯 &nbsp;Fun Facts
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;☕️ Latte art enthusiast with the goal of opening a cafe in the future \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🥊 Muay Thai / Kickboxing practitioner \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🥊 I train Muay Thai / Kickboxing \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🐬 I love dolphins
 
 
